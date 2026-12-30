@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or the notebooks, please cite the Geothermics article below."
+type: software
+title: "Geothermal reservoir temperature prediction with synthetic hydrogeochemical data"
+authors:
+  - family-names: "Tut Haklıdır"
+    given-names: "Füsun S."
+  - family-names: "Haklıdır"
+    given-names: "Mehmet"
+    orcid: "https://orcid.org/0000-0003-4985-1116"
+repository-code: "https://github.com/haklidir/rgc-dnn-ngboost-geothermal-temperature"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Advancing geothermal reservoir temperature prediction in the Western Anatolia (Türkiye) using synthetic hydrogeochemical data from rank–Gaussian copulas"
+  authors:
+    - family-names: "Tut Haklıdır"
+      given-names: "Füsun S."
+    - family-names: "Haklıdır"
+      given-names: "Mehmet"
+      orcid: "https://orcid.org/0000-0003-4985-1116"
+  journal: "Geothermics"
+  year: 2026
+  volume: 141
+  start: 103760
+  doi: "10.1016/j.geothermics.2026.103760"
